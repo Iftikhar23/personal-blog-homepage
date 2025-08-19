@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Blog Website Design</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#" class="logo"><span>b</span>logger</a>
+      <nav class="navbar">
+        <a href="#banner">banner</a>
+        <a href="#post">my posts</a>
+        <a href="#contact">contact me</a>
+      </nav>
+
+      <div class="icons">
+        <i class="fas fa-bars" id="menu-bars"></i>
+        <i class="fas fa-search" id="search-icon"></i>
+      </div>
+      <form action="" class="search-form">
+        <input
+          type="search"
+          name=""
+          placeholder="seach here...."
+          id="search-box"
+        />
+        <label for="seach-box" class="fas fa-search"></label>
+      </form>
+    </header>
+    <!-- header section ends! -->
+    <!-- banner section start! -->
+    <section class="banner" id="banner">
+      <div class="content">
+        <h3>explore the nature</h3>
+        <p>
+          "Explore the Nature" invites us to discover the beauty, peace, and hidden wonders of the natural world. It reminds us to connect with our surroundings and appreciate the harmony of life.
+        </p>
+        <a href="#" class="btn">my blogs</a>
+      </div>
+    </section>
+    <!-- banner section ends -->
+     <!-- types of post -->
+      <div class="type" id="filter-button">
+        <button data-category="Travel">Travel</button>
+        <button data-category="Tech">Tech</button>
+        <button data-category="Food">Food</button>
+      </div>
+    <!-- post section strat -->
+     <section><h1 id="category-heading">Travel Blogs</h1></section>
+      
+    <section class="post-container" id="post">
+      
+      <div class="post" data-category="Travel">
+        <img src="images/faisal mosque.jpeg" alt="" class="image" />
+        <div class="date">
+          <i class="far fa-clock"></i>
+          <span>1st may, 2025</span>
+        </div>
+        <h3 class="title">Faisal Mosque</h3>
+        <p class="text">
+          Faisal Mosque in Islamabad is Pakistan’s largest mosque and an iconic landmark. Its unique design resembles a Bedouin tent, symbolizing simplicity and strength. Surrounded by the Margalla Hills, it offers breathtaking views. Built with Saudi support, the mosque combines modern architecture with Islamic heritage, attracting visitors for prayer and tourism.
+        </p>
+        <p class="text">
+         The mosque can accommodate tens of thousands of worshippers, making it a central place for religious gatherings. Its white marble structure, adorned with calligraphy, reflects purity and peace. The absence of a traditional dome sets it apart, giving it a modern identity while preserving spiritual significance. It is truly Pakistan’s pride.
+        </p>
+        <div class="link">
+          <a href="#" class="user">
+            <i class="far fa-user"></i>
+            <span>by admin</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-comment"></i>
+            <span>(45)</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-share-square"></i>
+            <span>(29)</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="post" data-category="Travel">
+        <img src="images/Mazar-e-Quaid.jpg" alt="" class="image" />
+        <div class="date">
+          <i class="far fa-clock"></i>
+          <span>1st june, 2025</span>
+        </div>
+        <h3 class="title">Mazar-e-Quaid</h3>
+        <p class="text">
+    Mazar-e-Quaid, located in Karachi, is the mausoleum of Quaid-e-Azam Muhammad Ali Jinnah, the founder of Pakistan. Built with white marble, the structure reflects simplicity and grandeur. Surrounded by lush gardens, it stands as a symbol of respect and devotion, attracting visitors from across the country and the world.
+        </p>
+        <p class="text">
+         The mausoleum’s architecture combines modern and traditional styles, with its striking dome and arches. Inside, the resting place of Jinnah is accompanied by the graves of other notable leaders. Mazar-e-Quaid is not only a historical monument but also a reminder of Pakistan’s struggle for freedom and its leader’s enduring legacy.
+        </p>
+        <div class="link">
+          <a href="#" class="user">
+            <i class="far fa-user"></i>
+            <span>by admin</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-comment"></i>
+            <span>(45)</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-share-square"></i>
+            <span>(29)</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="post" data-category="Travel">
+        <img src="images/Badshahi Mosque.jpeg" alt="" class="image" />
+        <div class="date">
+          <i class="far fa-clock"></i>
+          <span>1st may, 2024</span>
+        </div>
+        <h3 class="title">Badshahi Mosque</h3>
+        <p class="text">
+         The Badshahi Mosque, located in Lahore, is one of the grandest and largest mosques in the world. Built by the Mughal Emperor Aurangzeb in 1673, it is an outstanding example of Mughal architecture. Made of red sandstone with marble inlay, it reflects the glory and cultural richness of that era.
+        </p>
+        <p class="text">
+         The mosque’s vast courtyard can accommodate thousands of worshippers, symbolizing unity and faith. Its majestic domes, minarets, and intricate carvings attract visitors from all over the world. Beyond being a place of worship, the Badshahi Mosque stands as a timeless monument, preserving the heritage and spiritual strength of Pakistan.
+        </p>
+        <div class="link">
+          <a href="#" class="user">
+            <i class="far fa-user"></i>
+            <span>by admin</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-comment"></i>
+            <span>(45)</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-share-square"></i>
+            <span>(29)</span>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="post" data-category="Tech">
+        <img src="images/laptop.jpeg" alt="" class="image" width="640" height="425"/>
+        <div class="date">
+          <i class="far fa-clock"></i>
+          <span>1st may, 2021</span>
+        </div>
+        <h3 class="title">Must-Have Gadgets That Redefine Modern Living</h3>
+        <p class="text">
+         Technology continues to evolve, bringing us gadgets that not only enhance productivity but also transform our daily experiences. From high-end cameras to advanced gaming consoles, each device offers unique benefits. These innovations make life more convenient, enjoyable, and immersive, catering to photography enthusiasts, gamers, fitness lovers, and everyday users.
+        </p>
+        <p class="text">
+         From the Nikon camera capturing flawless moments to the PlayStation providing thrilling adventures, every gadget shown here represents the power of innovation. Tablets and smartphones keep us connected, while VR headsets deliver virtual experiences like never before. Together, these gadgets create a digital lifestyle where entertainment and creativity blend seamlessly.
+        </p>
+        <div class="link">
+          <a href="#" class="user">
+            <i class="far fa-user"></i>
+            <span>by admin</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-comment"></i>
+            <span>(45)</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-share-square"></i>
+            <span>(29)</span>
+          </a>
+        </div>
+        
+      </div>
+
+     
+      <div class="post" data-category="Tech">
+        <img src="images/arduino.jpeg" alt="" class="image" width="640" height="425" />
+        <div class="date">
+          <i class="far fa-clock"></i>
+          <span>1st may, 2021</span>
+        </div>
+        <h3 class="title">Exploring the World of Arduino</h3>
+        <p class="text">
+          Arduino is an open-source electronics platform that makes building interactive projects easy for beginners and experts alike. It consists of simple hardware boards and user-friendly software, allowing you to connect sensors, LEDs, motors, and other components. With Arduino, you can bring ideas to life without needing deep technical knowledge.
+        </p>
+        <p class="text">
+          From hobbyists to engineers, Arduino is widely used for robotics, home automation, wearable tech, and even IoT applications. Its versatility and affordability have made it a favorite in education and innovation. With countless tutorials and a supportive community, anyone can start experimenting and creating exciting electronic projects using Arduino.
+        </p>
+        <div class="link">
+          <a href="#" class="user">
+            <i class="far fa-user"></i>
+            <span>by admin</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-comment"></i>
+            <span>(45)</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-share-square"></i>
+            <span>(29)</span>
+          </a>
+        </div>
+        
+      </div>
+
+      
+      <div class="post" data-category="Tech">
+        <img src="images/laptop1.jpeg" alt="" class="image" width="640" height="425"/>
+        <div class="date">
+          <i class="far fa-clock"></i>
+          <span>1st may, 2021</span>
+        </div>
+        <h3 class="title">Student Essentials for Smarter Learning</h3>
+        <p class="text">
+          In today’s fast-paced academic world, students rely on a blend of digital and traditional tools to stay productive. A laptop ensures efficient research and assignments, while a tablet offers flexibility for reading and quick note-taking. Together, they create a balanced learning experience that supports both study and creativity.
+        </p>
+        <p class="text">
+          Alongside digital devices, essentials like a mobile phone, diary, and earbuds play an equally important role. A mobile phone keeps students connected, earbuds make learning on the go easier, and a diary organizes schedules and goals. These essentials help students stay focused, efficient, and prepared for daily challenges.
+        </p>
+        <div class="link">
+          <a href="#" class="user">
+            <i class="far fa-user"></i>
+            <span>by admin</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-comment"></i>
+            <span>(45)</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-share-square"></i>
+            <span>(29)</span>
+          </a>
+        </div>
+        
+      </div>
+      <!-- Food blogs -->
+       <div class="post" data-category="Food">
+        <img src="images/food-dinner-lunch-461198.jpg" alt="" class="image" width="640" height="425"/>
+        <div class="date">
+          <i class="far fa-clock"></i>
+          <span>1st may, 2021</span>
+        </div>
+        <h3 class="title">The Irresistible Taste of Shawarma</h3>
+        <p class="text">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veniam est
+          id voluptates assumenda voluptas! Dolore earum molestias eos dolorem
+          hic cumque neque sequi aliquid harum velit. Magni ipsa vero rem eos
+          nam minima. Perferendis, consequatur necessitatibus reprehenderit
+          delectus aliquid laudantium dolor consequuntur maxime at, maiores
+          ipsam odio. Aliquid, consectetur officiis?
+        </p>
+        <p class="text">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero sunt,
+          et reprehenderit repudiandae iusto eaque non eos unde error hic minima
+          architecto voluptatem ipsa nihil nemo possimus mollitia. Porro quam
+          atque nihil, modi quae id aut voluptatem provident a harum fugiat
+          velit vel veritatis iure, fuga et ipsum neque eveniet!
+        </p>
+        <div class="link">
+          <a href="#" class="user">
+            <i class="far fa-user"></i>
+            <span>by admin</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-comment"></i>
+            <span>(45)</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-share-square"></i>
+            <span>(29)</span>
+          </a>
+        </div>
+      </div>
+      
+       <div class="post" data-category="Food">
+        <img src="images/chines.jpg" alt="" class="image" width="640" height="425"/>
+        <div class="date">
+          <i class="far fa-clock"></i>
+          <span>1st may, 2021</span>
+        </div>
+        <h3 class="title">Beef and Broccoli</h3>
+        <p class="text">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veniam est
+          id voluptates assumenda voluptas! Dolore earum molestias eos dolorem
+          hic cumque neque sequi aliquid harum velit. Magni ipsa vero rem eos
+          nam minima. Perferendis, consequatur necessitatibus reprehenderit
+          delectus aliquid laudantium dolor consequuntur maxime at, maiores
+          ipsam odio. Aliquid, consectetur officiis?
+        </p>
+        <p class="text">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero sunt,
+          et reprehenderit repudiandae iusto eaque non eos unde error hic minima
+          architecto voluptatem ipsa nihil nemo possimus mollitia. Porro quam
+          atque nihil, modi quae id aut voluptatem provident a harum fugiat
+          velit vel veritatis iure, fuga et ipsum neque eveniet!
+        </p>
+        <div class="link">
+          <a href="#" class="user">
+            <i class="far fa-user"></i>
+            <span>by admin</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-comment"></i>
+            <span>(45)</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-share-square"></i>
+            <span>(29)</span>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Food blogs -->
+       <div class="post" data-category="Food">
+        <img src="images/momos.jpeg" alt="" class="image" width="640" height="425"/>
+        <div class="date">
+          <i class="far fa-clock"></i>
+          <span>1st may, 2021</span>
+        </div>
+        <h3 class="title">Chicken Patties</h3>
+        <p class="text">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veniam est
+          id voluptates assumenda voluptas! Dolore earum molestias eos dolorem
+          hic cumque neque sequi aliquid harum velit. Magni ipsa vero rem eos
+          nam minima. Perferendis, consequatur necessitatibus reprehenderit
+          delectus aliquid laudantium dolor consequuntur maxime at, maiores
+          ipsam odio. Aliquid, consectetur officiis?
+        </p>
+        <p class="text">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero sunt,
+          et reprehenderit repudiandae iusto eaque non eos unde error hic minima
+          architecto voluptatem ipsa nihil nemo possimus mollitia. Porro quam
+          atque nihil, modi quae id aut voluptatem provident a harum fugiat
+          velit vel veritatis iure, fuga et ipsum neque eveniet!
+        </p>
+        <div class="link">
+          <a href="#" class="user">
+            <i class="far fa-user"></i>
+            <span>by admin</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-comment"></i>
+            <span>(45)</span>
+          </a>
+          <a href="#" class="icon">
+            <i class="far fa-share-square"></i>
+            <span>(29)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <div class="button">
+     <button onclick="prevPage()">Previous</button>
+      <button onclick="nextPage()">Next</button>
+      </div>
+      <!-- contact form -->
+
+      <section class="contact" id="contact">
+      <form action="">
+        <h3>contact me</h3>
+        <div class="inputBox">
+          <input type="text" id="name" placeholder="Name">
+          <input type="text" id="email" placeholder="Email">
+        </div>
+        <div class="inputBox">
+          <input type="number" id="number" placeholder="number">
+          <input type="text" id="subject" placeholder="subject">
+        </div>
+        <textarea name="" placeholder="message" id="message" cols="30" rows="10"></textarea>
+        <input type="submit" value="send message" class="btn">
+      </form>  
+      </section>
+    <!-- footer section start -->
+    <section class="footer">
+      <div class="follow">
+        <a href="#" class="fab fa-facebook-f"></a>
+        <a href="#" class="fab fa-twitter"></a>
+        <a href="#" class="fab fa-instagram"></a>
+        <a href="#" class="fab fa-linkedin"></a>
+      </div>
+      <div class="credit">created by <span>Hafza designer</span> | all rights reserved</div>
+    </section> 
+    <script src="script.js"></script>
+  </body>
+</html>
